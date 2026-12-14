@@ -2,12 +2,7 @@ package com.learn.ecommerce.servlet;
 
 import java.io.File;
 
-/**
- * All application settings in ONE place.
- *
- * Why a config class? If the port or database file ever changes, you only
- * edit this file instead of searching through the whole project.
- */
+
 public final class AppConfig {
 
     /** Port of the web server. Override with:  PORT=9090 mvn compile exec:exec */
